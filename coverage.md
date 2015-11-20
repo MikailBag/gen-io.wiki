@@ -1,0 +1,6 @@
+gen-io uses travis-ci.org to test itself.
+
+#FAQ
+##I see 'build failing'
+it is about version in GitHub, it mustn't be stable.
+You can find version you need in table below. There is a link to a build info. There is info is build passing or no.
